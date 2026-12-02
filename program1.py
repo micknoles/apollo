@@ -1,6 +1,6 @@
 #Lab 2
 #Sorting numbers
-#Github test
+#Github test 3
 ## Ask the user to enter three numbers.
 
 
